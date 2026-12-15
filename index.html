@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="ar"><head><meta name="color-scheme" content="light"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>خطوة | رياضيات البكالوريا</title><link rel="icon" href="data:,"><style id="page-css">*{box-sizing:border-box}html{-webkit-text-size-adjust:100%} body{margin:0} :root{--ds-page:#fdfcfb;--ds-ink:#4d3533;--ds-ink-2:rgba(77,53,51,.7);--ds-ink-4:rgba(77,53,51,.2);--ds-hairline:rgba(77,53,51,.1);--ds-teal:#73a89a;--ds-raised:#f6f2ef} .site-page{padding:24px;width:100%;max-width:1040px;display:flex;flex-direction:column;gap:48px;margin:auto;font:14px/24px system-ui,sans-serif;color:var(--ds-ink)} .site-page[lang=ar]{font-family:'Plex Arabic',system-ui,sans-serif} .site-page>*{min-width:0} .site-page :focus-visible{outline:2px solid var(--ds-ink);outline-offset:2px} .site-note{margin:0;color:var(--ds-ink-2);max-width:72ch} .site-inline-link{color:inherit;text-underline-offset:.2em} @media(min-width:720px){.site-page{padding:36px}}
+@font-face { font-family: 'Plex Arabic'; src: url(PAGE_ASSET_0_END) format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Plex Arabic'; src: url(PAGE_ASSET_1_END) format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Plex Arabic'; src: url(PAGE_ASSET_2_END) format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Plex Arabic'; src: url(PAGE_ASSET_3_END) format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Plex Arabic'; src: url(PAGE_ASSET_4_END) format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Plex Arabic'; src: url(PAGE_ASSET_5_END) format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Plex Arabic'; src: url(PAGE_ASSET_6_END) format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Plex Arabic'; src: url(PAGE_ASSET_7_END) format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+
+html, body, #root { margin: 0; min-height: 100%; }
+body {
+    background: var(--ds-page);
+    font-family: "Plex Arabic", system-ui, sans-serif;
+}
+
+/* Khatwa — page styles, all prefixed kh- */
+
+.kh-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--ds-hairline);
+}
+.kh-mark {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--ds-ink);
+}
+.kh-where { font-size: 12px; color: var(--ds-ink-2); }
+
+.kh-hero { padding: 40px 0 28px; }
+.kh-title {
+    margin: 0;
+    font-size: clamp(30px, 6vw, 50px);
+    font-weight: 700;
+    line-height: 1.22;
+    color: var(--ds-ink);
+    max-width: 18ch;
+}
+.kh-lede {
+    margin: 20px 0 0;
+    max-width: 52ch;
+    font-size: 16px;
+    line-height: 1.9;
+    color: var(--ds-ink-2);
+}
+.kh-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.kh-btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 20px;
+    border-radius: 999px;
+    background: var(--ds-ink);
+    color: var(--ds-page);
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.kh-btn-quiet {
+    background: transparent;
+    color: var(--ds-ink);
+    box-shadow: inset 0 0 0 1px var(--ds-ink-4);
+}
+
+.kh-lead { margin: 30px 0 0; text-align: center; }
+.kh-lead img {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 26px;
+    box-shadow: 0 14px 36px rgba(77, 53, 51, 0.16);
+}
+.kh-lead figcaption { margin-top: 14px; font-size: 12px; color: var(--ds-ink-2); }
+
+.kh-block { padding: 46px 0 0; }
+.kh-label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--ds-ink-2);
+}
+.kh-label-light { color: rgba(255, 255, 255, 0.62); }
+.kh-h2 {
+    margin: 12px 0 0;
+    font-size: clamp(22px, 4vw, 30px);
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--ds-ink);
+}
+
+.kh-list {
+    list-style: none;
+    margin: 18px 0 0;
+    padding: 0;
+    border-top: 1px solid var(--ds-hairline);
+}
+.kh-list li {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--ds-hairline);
+}
+.kh-item-name {
+    display: block;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--ds-ink);
+}
+.kh-item-text {
+    display: block;
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.85;
+    color: var(--ds-ink-2);
+}
+
+.kh-block-head { display: flex; flex-direction: column; gap: 10px; }
+.kh-note { margin: 0; max-width: 52ch; font-size: 15px; line-height: 1.85; color: var(--ds-ink-2); }
+
+.kh-shots { display: grid; grid-template-columns: 1fr; gap: 26px; margin-top: 22px; }
+.kh-shots figure { margin: 0; }
+.kh-shots img {
+    display: block;
+    width: 100%;
+    max-width: 330px;
+    height: auto;
+    margin-inline: auto;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(77, 53, 51, 0.13);
+}
+.kh-shots figcaption {
+    margin-top: 12px;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--ds-ink-2);
+}
+
+.kh-steps { list-style: none; margin: 18px 0 0; padding: 0; }
+.kh-steps li {
+    display: grid;
+    grid-template-columns: 34px 1fr;
+    gap: 12px;
+    padding: 16px 0;
+    border-top: 1px solid var(--ds-hairline);
+}
+.kh-step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--ds-raised);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ds-ink);
+}
+
+.kh-board {
+    margin: 46px -24px 0;
+    padding: 32px 24px;
+    background: var(--ds-raised);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+}
+.kh-board-text p { margin: 12px 0 0; font-size: 15px; line-height: 1.85; color: var(--ds-ink-2); }
+.kh-board img {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin-inline: auto;
+    border-radius: 26px;
+    box-shadow: 0 12px 30px rgba(20, 45, 32, 0.22);
+    -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 86%, rgba(0, 0, 0, 0) 100%);
+    mask-image: linear-gradient(to bottom, #000 0, #000 86%, rgba(0, 0, 0, 0) 100%);
+}
+
+.kh-facts {
+    list-style: none;
+    margin: 18px 0 0;
+    padding: 0;
+    border-top: 1px solid var(--ds-hairline);
+}
+.kh-facts li {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--ds-hairline);
+}
+.kh-facts li > span:first-child { font-size: 13px; color: var(--ds-ink-2); }
+.kh-facts li > span:last-child { font-size: 16px; font-weight: 600; color: var(--ds-ink); }
+.kh-also { margin: 20px 0 0; max-width: 56ch; font-size: 15px; line-height: 1.85; color: var(--ds-ink-2); }
+
+.kh-contact {
+    margin: 48px -24px -24px;
+    padding: 38px 24px 42px;
+    background: var(--ds-ink);
+}
+.kh-contact-title {
+    margin: 12px 0 0;
+    font-size: clamp(24px, 5vw, 36px);
+    font-weight: 700;
+    line-height: 1.3;
+    color: #fff;
+}
+.kh-contact-link {
+    display: inline-block;
+    margin-top: 18px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #fff;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+    padding-bottom: 3px;
+}
+.kh-contact-links { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 22px; }
+.kh-contact-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.78);
+    text-decoration: none;
+}
+.kh-contact-links a:hover { color: #fff; }
+
+@media (min-width: 720px) {
+    .kh-list li { grid-template-columns: 200px 1fr; gap: 24px; align-items: start; padding: 18px 0; }
+    .kh-block-head { flex-direction: row; align-items: baseline; justify-content: space-between; gap: 36px; }
+    .kh-shots { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+    .kh-board { margin-inline: -36px; padding: 44px 36px; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 40px; }
+    .kh-board img { margin-inline: 0; justify-self: end; }
+    .kh-facts li { grid-template-columns: 180px 1fr; gap: 24px; align-items: baseline; }
+    .kh-contact { margin-inline: -36px; margin-bottom: -36px; padding: 52px 36px 56px; }
+}
+
+@media (max-width: 719px) {
+    .kh-hero { padding-top: 16px; }
+}
+</style><!--
+Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+
+This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+--></head><body><div id="root"><main class="site-page" dir="rtl" lang="ar"><div class="kh-top"><span class="kh-mark">خطوة</span><span class="kh-where">مشروع شخصي · 2026</span></div><section class="kh-hero"><h1 class="kh-title">رياضيات البكالوريا، خطوة خطوة.</h1><p class="kh-lede">تطبيق بيعطي التلميذ تمرين، بيصحّح جوابه كتعبير رياضي، وبيسمّي الغلطة بالتحديد: نسيت مشتقّة الداخل، قلبت الإشارة، نزّلت الأسّ غلط. سبع دروس للبكالوريا، بالدارجة اللبنانية ومع المصطلحات بالفرنسي.</p><div class="kh-actions"><a class="kh-btn" href="https://files.instinct.com/b00gzgcj6evc-khatwa-ai-math-tutor-for-the" rel="noopener noreferrer" target="_blank">جرّب التطبيق</a><a class="kh-btn kh-btn-quiet" href="https://files.instinct.com/a89khcf17wph-khatwa-bac-maths-step-by-step" rel="noopener noreferrer" target="_blank">دراسة الحالة</a></div></section><figure class="kh-lead"><img alt="شاشة خطوة الرئيسية: عنوان التطبيق وسبع دروس للبكالوريا" data-page-asset="PAGE_ASSET_8_END"/><figcaption>شاشة البداية: سبع دروس، وبلا تسجيل وبلا تتبّع.</figcaption></figure><section class="kh-block"><div class="kh-label">شو بيعمل للتلميذ</div><ul class="kh-list"><li><span class="kh-item-name">اختار الدرس</span><span class="kh-item-text">سبع دروس: ثلاث بالاشتقاق (حدوديّة، لوغاريتم، أسّية)، تنتين بالأعداد العُقدية، والاحتمالات والتكامل. كل درس بيتولّد تمرينه لحاله، فما في تمرين محفوظ من قبل.</span></li><li><span class="kh-item-name">حلّ التمرين</span><span class="kh-item-text">بتكتب جوابك متل ما بتكتبه على ورقة، والجواب بينقرا كتعبير رياضي. طريقتين مختلفتين بالشكل للجواب الصح بيمرقوا الاتنين.</span></li><li><span class="kh-item-name">اعرف الغلطة</span><span class="kh-item-text">الجواب الغلط ما بيرجع بكلمة «غلط». بيرجع بالسبب: بهيدا الحد المعامل غلط، لازم يكون ١ مش ٥.</span></li><li><span class="kh-item-name">اطلب الشرح</span><span class="kh-item-text">إذا بدك، المدرّس الذكي بيشرح الغلطة اللي شخصها المحرّك، بالدارجة اللبنانية. اختياري، وبيحتاج مفتاح مجاني من Google.</span></li></ul></section><section class="kh-block"><div class="kh-block-head"><div class="kh-label">شاشات من التطبيق</div><p class="kh-note">التمرين بينعرض بخط واضح، وبعد التحقّق بيطلع التشخيص تحت الجواب مباشرة. إذا كان الغلط بأكتر من حد، بيفصّلهن ويسمّي كل واحد.</p></div><div class="kh-shots"><figure><img alt="شاشة تمرين: f(x) = 4x³ − 4x² − 5x + 2، والمطلوب المشتقّة" data-page-asset="PAGE_ASSET_9_END"/><figcaption>التمرين، والجواب بينكتب بالعربي أو باللاتيني.</figcaption></figure><figure><img alt="شاشة تصحيح: خطوة خطوة، والغلط مو بحد واحد، مع اسم الغلطة بكل حد" data-page-asset="PAGE_ASSET_10_END"/><figcaption>التصحيح بيسمّي الغلط، مش بس بيقول إنه غلط.</figcaption></figure></div></section><section class="kh-block"><div class="kh-label">كيف بيشتغل</div><ol class="kh-steps"><li><span class="kh-step-num">1</span><div><span class="kh-item-name">المحرّك</span><p class="kh-item-text">بيولّد التمرين وبيحسب الحل الصحيح لحاله، خطوة خطوة، لكل درس. صفر ذكاء اصطناعي بهالخطوة، فما في مجال لجواب غلط.</p></div></li><li><span class="kh-step-num">2</span><div><span class="kh-item-name">التصحيح</span><p class="kh-item-text">جوابك بينقرا كتعبير رياضي مش كنص، وبينقارن بالقيمة الصحيحة عند نقاط كتير. هيك جوابين مختلفين بالشكل بيصحّوا الاتنين، والغلط ما بيمرق.</p></div></li><li><span class="kh-step-num">3</span><div><span class="kh-item-name">التشخيص</span><p class="kh-item-text">لكل درس مكتبة أغلاط شائعة: نسيت مشتقّة الداخل، نزّلت الأسّ غلط، قلبت الإشارة. جوابك بينقارن فيها، فبيطلعلك اسم الغلطة.</p></div></li><li><span class="kh-step-num">4</span><div><span class="kh-item-name">المدرّس</span><p class="kh-item-text">موديل لغوي بياخد تشخيص المحرّك وخطوات الحل وبيشرح بالدارجة. ما بيصحّح وبيحكم: هو بيشرح حكم وصل إليه المحرّك.</p></div></li></ol></section><section class="kh-board"><div class="kh-board-text"><div class="kh-label">سبّورة</div><h2 class="kh-h2">نفس التطبيق، بثيم السبّورة.</h2><p>لون أخضر وطبشورة، متل اللوح اللي بالتلميذ بالصف. التلميذ بيقلب الثيم من فوق، والدرس والتشخيص بيضلّوا نفس الشي.</p></div><img alt="خطوة بثيم السبّورة الخضراء، صفحة كيف بيشتغل" data-page-asset="PAGE_ASSET_11_END"/></section><section class="kh-block"><div class="kh-label">ليش بيثق فيه التلميذ</div><ul class="kh-facts"><li><span>الجواب الصحيح</span><span>بيجي من محرّك رياضي، مش من موديل لغوي</span></li><li><span>الفحوصات</span><span>8049 فحص آلي على المحرّك، بلا فشل</span></li><li><span>البيانات</span><span>بلا حساب، بلا سيرفر، بلا تتبّع</span></li><li><span>البنية</span><span><bdi>React</bdi> و<bdi>TypeScript</bdi>، والمحرّك مكتوب من الصفر</span></li></ul><p class="kh-also">المشروع شخصي: ما في مدرسة ولا عميل وراه، وما في رسوم على التلميذ. التطبيق شغّال على رابط مفتوح، ودراسة الحالة بتحكي كل شي من أول السؤال لآخر فحص.</p></section><section class="kh-contact"><div class="kh-label kh-label-light">جرّبه بنفسك</div><h2 class="kh-contact-title">افتح التطبيق وحلّ تمرين.</h2><a class="kh-contact-link" href="https://files.instinct.com/b00gzgcj6evc-khatwa-ai-math-tutor-for-the" rel="noopener noreferrer" target="_blank">خطوة · التطبيق</a><div class="kh-contact-links"><a href="https://files.instinct.com/a89khcf17wph-khatwa-bac-maths-step-by-step" rel="noopener noreferrer" target="_blank">دراسة الحالة</a><a href="https://www.behance.net/gallery/259895711/khatwa" rel="noopener noreferrer" target="_blank">Behance</a><a href="https://www.behance.net/ezzatelsayed" rel="noopener noreferrer" target="_blank">أعمال ثانية</a></div></section><footer class="site-note">مشروع شخصي، 2026. التطبيق مجاني وبلا حساب، وما في وراه شركة.</footer></main></div><script src="assets-1.js"></script><script src="assets-2.js"></script><script src="assets-3.js"></script><script src="assets-4.js"></script><script>(()=>{const assets=JSON.parse(globalThis.pageParts.join(''));const replace=s=>s.replace(/PAGE_ASSET_(\d+)_END/g,(_,i)=>assets[Number(i)]);const sheet=document.getElementById('page-css');sheet.textContent=replace(sheet.textContent);for(const img of document.querySelectorAll('img[data-page-asset]')){img.src=replace(img.dataset.pageAsset);img.removeAttribute('data-page-asset');}})();</script></body></html>
